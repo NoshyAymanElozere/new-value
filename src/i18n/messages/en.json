@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "title": "Valeo Technical Company | AC Maintenance & Repair in Kuwait",
+    "description": "Valeo Technical Company - Specialists in maintenance and repair of air conditioning, cooling, and air purification systems in Kuwait since 2007. Professional services, maintenance contracts, emergency services.",
+    "keywords": "AC maintenance Kuwait, air conditioner repair Kuwait, AC maintenance contracts, chiller maintenance, air purification"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "gallery": "Gallery",
+    "clients": "Clients",
+    "contact": "Contact",
+    "requestService": "Request Service"
+  },
+  "hero": {
+    "title": "Valeo Technical Company",
+    "subtitle": "Maintenance & Repair of Air Conditioning, Cooling & Air Purification Systems",
+    "slogan": "Getting a customer is important... but keeping them through excellent service is even more important.",
+    "cta": "Request Service Now",
+    "learnMore": "Learn More"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Learn About Valeo Technical Company",
+    "description": "Valeo Technical Company is a Kuwaiti company specialized exclusively in the maintenance and repair of air conditioning, cooling, and air purification systems. Established in Kuwait – 2007. As a member of Castillo International for General Trading & Contracting, our focused expertise gives us a strong advantage in professionalism and quality.",
+    "vision": {
+      "title": "Our Vision",
+      "text": "To be the first choice in Kuwait for AC maintenance services through high quality and building long-term relationships based on trust."
+    },
+    "values": {
+      "title": "Our Values",
+      "readiness": "Complete readiness before accepting any new client",
+      "quality": "Quality and professionalism in performance",
+      "commitment": "Commitment to technical standards and deadlines",
+      "satisfaction": "Customer satisfaction is our priority"
+    },
+    "team": {
+      "title": "Our Management Team",
+      "ceo": "CEO",
+      "executiveDirector": "Executive Director",
+      "deputyManager": "Deputy Manager",
+      "chillersHead": "Head of Chillers Department",
+      "financeManager": "Finance Manager",
+      "operationsHead": "Head of Operations",
+      "technicalLead": "Technical Lead",
+      "seniorTechnician": "Senior Technician"
+    },
+    "performance": {
+      "title": "Commitment to Performance Development",
+      "text": "At Valeo Technical Company, we are committed to holding regular meetings at our headquarters that bring together management and maintenance team leaders, with the aim of monitoring workflow, discussing challenges, and continuously improving performance to ensure we deliver the highest quality services to our clients."
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We provide comprehensive and specialized services in air conditioning and cooling",
+    "split": {
+      "title": "Split AC Maintenance",
+      "description": "Maintenance and repair of all types of split air conditioners from all international brands"
+    },
+    "central": {
+      "title": "Central AC",
+      "description": "Maintenance and repair of central air conditioning systems for buildings and large facilities"
+    },
+    "chillers": {
+      "title": "Chillers",
+      "description": "Maintenance and repair of chiller units of all sizes and types"
+    },
+    "airPurification": {
+      "title": "Air Purification",
+      "description": "Cleaning and purifying air systems and improving indoor air quality"
+    },
+    "contracts": {
+      "title": "Periodic Maintenance Contracts",
+      "description": "Comprehensive maintenance contracts that ensure your equipment efficiency throughout the year"
+    },
+    "emergency": {
+      "title": "Emergency Services",
+      "description": "Fast and immediate repair services around the clock for emergency cases"
+    }
+  },
+  "clients": {
+    "title": "Our Clients & Certifications",
+    "subtitle": "We are proud of our valued clients' trust",
+    "accreditation": "Valeo Technical Company is officially registered with the National Fund for Small and Medium Enterprise Development, and is accredited by the Central Agency for Public Tenders, Kuwait Oil Company (KOC), Ministry of Health, and several other government agencies."
+  },
+  "gallery": {
+    "title": "Work Gallery",
+    "subtitle": "A glimpse of our work and team",
+    "categories": {
+      "all": "All",
+      "work": "Maintenance Work",
+      "team": "Work Team",
+      "vehicles": "Service Vehicles",
+      "meetings": "Meetings"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We are here to serve you",
+    "address": {
+      "label": "Address",
+      "value": "Kuwait - Sharq - Ahmed Al-Jaber Street - Al-Sarraf Tower - Floor 9 - Office A"
+    },
+    "phone": {
+      "label": "Phone",
+      "value": "+965 50441350"
+    },
+    "website": {
+      "label": "Website",
+      "value": "valeokw.com"
+    },
+    "instagram": {
+      "label": "Instagram",
+      "value": "@valeokw"
+    },
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "service": "Service Type",
+      "message": "Your Message",
+      "submit": "Send",
+      "selectService": "Select Service Type"
+    }
+  },
+  "footer": {
+    "company": "Valeo Technical Company",
+    "tagline": "A member of Castillo International for General Trading & Contracting",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Information",
+    "followUs": "Follow Us",
+    "rights": "All Rights Reserved",
+    "established": "Established in 2007"
+  },
+  "common": {
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "whatsapp": "WhatsApp"
+  }
+}
